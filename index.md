@@ -58,7 +58,7 @@ Each step permission is optional. You can always type your steps.
 - Data stays on your device until you remove it
 - **Delete everything:** uninstall the app, or clear its storage in Android settings
 - **Exported files** must be deleted by you
-- Before an import, the app keeps a safety copy in its private storage. It keeps the newest 10. Uninstalling or clearing storage removes them
+- Before an import or before it removes days, the app keeps a safety copy in its private storage. It keeps the newest 10. Uninstalling or clearing storage removes them
 - **Remove permissions:** use Android settings or Health Connect at any time
 - Deleting The Fitness Ledger doesn't delete data held by Health Connect or other apps
 
