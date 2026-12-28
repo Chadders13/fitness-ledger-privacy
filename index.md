@@ -4,11 +4,11 @@ title: "The Fitness Ledger: Privacy Policy"
 
 # The Fitness Ledger: Privacy Policy
 
-**Last updated:** 25 December 2026
+**Last updated:** 28 December 2026
 
-**Developer:** Andrew Chadwick
+**Developer:** Andy Chadwick
 
-**Contact:** chadders13+fitness@googlemail.com
+**Contact:** chadwicksys13@gmail.com
 
 ## In short
 - The Fitness Ledger keeps your data **on your device**
@@ -77,4 +77,4 @@ The Fitness Ledger is not aimed at children.
 If this policy changes, the new version will appear on this page with a new date.
 
 ## Contact
-Questions about privacy: chadders13+fitness@googlemail.com
+Questions about privacy: chadwicksys13@gmail.com
